@@ -273,8 +273,7 @@ static void Update_Game_State(uint32_t current_time)
     }
 
     /*
-     * Apply gravity at an average rate of 3/4 units per frame. This is about
-     * 10 percent weaker than the previous 33/40-unit average.
+     * Apply gravity at an average rate of 7/10 units per frame.
      */
     game.gravity_accumulator += BIRD_GRAVITY_NUMERATOR;
 

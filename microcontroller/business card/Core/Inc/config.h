@@ -25,8 +25,8 @@
 /* Physics uses 1/16-pixel units; negative is up and positive is down. */
 #define BIRD_FLAP_VELOCITY             (-7)
 #define BIRD_GRAVITY                   1
-#define BIRD_GRAVITY_NUMERATOR         3U
-#define BIRD_GRAVITY_DENOMINATOR       4U
+#define BIRD_GRAVITY_NUMERATOR         7U
+#define BIRD_GRAVITY_DENOMINATOR       10U
 #define BIRD_TERMINAL_VELOCITY         6
 
 /* Player lives and collision/game-over timing. */
